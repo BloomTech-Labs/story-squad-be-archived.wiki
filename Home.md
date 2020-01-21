@@ -1,0 +1,1 @@
+Welcome to the story-squad-be wiki!This wiki is for Front End of project Story Squad. Our aim is to make the github code self explanatory on this wiki. Please feel free to contact any of the team mates ,if you have further questions.
