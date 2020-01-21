@@ -6,4 +6,5 @@
 ##### child: child info validator
 ##### stripe: add card , card info, subscription status
 
-### internal: parent, child jwt
+### internal: 
+##### parent, child jwt
