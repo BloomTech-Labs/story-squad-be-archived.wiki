@@ -1,3 +1,4 @@
+Files for the creation of database table schema, data migrations, and table seeding.
 ### entity
 This folder contains the classes that dictate table structure for a TypeORM configured database.
 * Admin - Defines a table containing Admin user data. Each entry contains a numerical, auto-generated id primary key, unique email address, encrypted password, role of 'admin' or 'moderator', and a boolean indicating if the user's password must be reset.
