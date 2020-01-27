@@ -1,2 +1,3 @@
-### typorm-connection
-##### connection to info on env (private) file url.
+Utilities used within other components.
+## typorm-connection
+A function which returns the database configuration key to use depending on environment variables.
