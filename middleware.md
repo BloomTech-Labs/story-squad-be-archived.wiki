@@ -6,7 +6,6 @@ Validates received authorization header's json web token and finds the logged-in
 ### only
 This middleware further restricts endpoints to one type of user: Parent, Child, or Admin. It must be preceded by the jwt middleware.
 ### stripe
-#### with the public test, stripe key.
-
+Creates a new Stripe customer for a new Parent user prior to any stripe routes, and saves the Stripe customer id to the Parent user data.
 ### validate
-#### to validate all steps of registeration, login,payment, subscribe.
+Globally validates received payload for fields, types, and accepted values and then copies them to a new key on the request or response.locals object prior to any endpoint. Specific transformations are restricted by path name and/or method.
