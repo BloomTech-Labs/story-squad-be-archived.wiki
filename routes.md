@@ -1,11 +1,12 @@
-### auth
-##### routes to register and login
-
-### canon
-##### routes to get and post the current chapter
-
-### child
-##### if subscribed able to get child info, update info, delete account and update preferences.
+For more detail, [view the endpoint details in the README](https://github.com/Lambda-School-Labs/story-squad-be#endpoints).
+## admin
+Endpoints for Admin user account information, login, and registration. 
+## auth
+Endpoints for Parent user login and registration. 
+## canon
+Endpoints for Admin users to add activities, and Child users to view them.
+## child
+Endpoints for Parents to manage Child users, and for Child users to get own user data.
 
 ### parent
 ##### if registered, able to get parent info.
