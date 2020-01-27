@@ -1,1 +1,5 @@
-Welcome to the story-squad-be wiki!This wiki is for Back End of project Story Squad. Our aim is to make the GitHub code self explanatory on this wiki. Please feel free to contact any of the team mates, if you have further questions.
+Welcome to the Story Squad Front End wiki! 
+
+Here you'll find detailed documentation of Story Squad's many moving parts. For a more concise overview, please take a look at the project docs.
+
+If you have any questions, please feel free to contact a team member.
