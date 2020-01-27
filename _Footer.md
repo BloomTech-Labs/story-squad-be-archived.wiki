@@ -1,1 +1,0 @@
-This is Github Wiki for Back End of Story Squad Project.
