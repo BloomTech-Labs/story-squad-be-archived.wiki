@@ -97,3 +97,42 @@ export class myMigrationNameHere1580345110163 implements MigrationInterface {
 
 }
 ```
+
+## Step 4
+
+Read and edit the generated migration to prevent data loss. TypeORM will often drop and create new tables/columns instead of renaming. See the [queryRunner documentation](https://github.com/typeorm/typeorm/blob/master/docs/migrations.md#using-migration-api-to-write-migrations) for making manual changes, and be mindful of issues (for example, generating a migration after renaming a table will break it's foreign key constraint).
+
+_See an example below, or [move to Step 5](#step-5)_
+
+#### Example:
+
+Continuing the [example from Step 3](#example-1), I edit the `up` method replacing:
+```
+        await queryRunner.query(`ALTER TABLE "submission" DROP COLUMN "image"`, undefined);
+        await queryRunner.query(`ALTER TABLE "submission" ADD "image1" character varying`, undefined);
+```
+with:
+```
+        await queryRunner.renameColumn('submission', 'image', 'image1')
+```
+to keep the data from the "image" column in "image1". I make a similar, but reversed change to the `down` method. The resulting file now looks like this:
+```
+import {MigrationInterface, QueryRunner} from "typeorm";
+
+export class myMigrationNameHere1580345110163 implements MigrationInterface {
+    name = 'myMigrationNameHere1580345110163'
+
+    public async up(queryRunner: QueryRunner): Promise<any> {
+        await queryRunner.renameColumn('submission', 'image', 'image1')
+        await queryRunner.query(`ALTER TABLE "submission" ADD "image2" character varying`, undefined);
+        await queryRunner.query(`ALTER TABLE "submission" ADD "image3" character varying`, undefined);
+    }
+
+    public async down(queryRunner: QueryRunner): Promise<any> {
+        await queryRunner.query(`ALTER TABLE "submission" DROP COLUMN "image3"`, undefined);
+        await queryRunner.query(`ALTER TABLE "submission" DROP COLUMN "image2"`, undefined);
+        await queryRunner.renameColumn('submission', 'image1', 'image')
+    }
+
+}
+```
