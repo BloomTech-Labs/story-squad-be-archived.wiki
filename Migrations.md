@@ -23,6 +23,8 @@ Stop any local server (ran using `yarn dev`)*, and make the changes to [entity](
 
 \* alternatively repeat Step 1 and disable `synchronize` for the `'development'` config
 
+_See an example below, or [move to Step 3](#step-3)_
+
 #### Example:
 Given an entity `Submission.ts` which has an id and [data URI](https://en.wikipedia.org/wiki/Data_URI_scheme) image:
 ```
@@ -66,6 +68,8 @@ export { Submission };
 Generate a migration for your entity changes. TypeORM will connect to the database, compare it with the current Entity files, and generate a series of SQL queries to get the database to match the new entity schema.
 
 Use the command `yarn typeorm-dev migration:generate -n my-migration-name-here`
+
+_See an example below, or [move to Step 4](#step-4)_
 
 #### Example:
 
