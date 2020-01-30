@@ -106,16 +106,21 @@ _See an example below, or [move to Step 5](#step-5)_
 
 #### Example:
 
-Continuing the [example from Step 3](#example-1), I edit the `up` method replacing:
+Continuing the [example from Step 3](#example-1), I edit the `up` method to keep the data from the "image" column in "image1" by replacing:
+
 ```
         await queryRunner.query(`ALTER TABLE "submission" DROP COLUMN "image"`, undefined);
         await queryRunner.query(`ALTER TABLE "submission" ADD "image1" character varying`, undefined);
 ```
+
 with:
+
 ```
         await queryRunner.renameColumn('submission', 'image', 'image1')
 ```
-to keep the data from the "image" column in "image1". I make a similar, but reversed change to the `down` method. The resulting file now looks like this:
+
+I make a similar, but reversed change to the `down` method. The resulting file now looks like this:
+
 ```
 import {MigrationInterface, QueryRunner} from "typeorm";
 
@@ -136,3 +141,28 @@ export class myMigrationNameHere1580345110163 implements MigrationInterface {
 
 }
 ```
+
+## Step 5
+
+Run the migration to update the database.
+
+Use the command `yarn typeorm-dev migration:run`
+
+Afterwards you can double-check by making TypeORM generate a new migration. If everything worked, nothing will be created and the console will output: `No changes in database schema were found - cannot generate a migration. To create a new empty migration use "typeorm migration:create" command`. If it did create a new file, this may indicate something wrong with your previous migration, or something wrong with TypeORM (renaming postgreSQL tables with foreign keys generates incorrect migrations). If so, you should `migration:revert` and rethink your migration or schema changes.
+
+Use the command `yarn typeorm-dev migration:generate -n checking-previous-migration`
+
+## Step 6
+
+After running the migration and ensuring both TypeORM and the database are working as expected, run the migration on the staging environment. This will require the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli).
+
+Use the commands: 
+```
+heroku login
+```
+Replace `your-review-app-name` with the name of your staging review app. See the Staging/QA page for instructions.
+```
+heroku run yarn typeorm migration:run -a your-review-app-name
+```
+
+Additionally, you can directly connect to the database with a postgreSQL client, like [pgAdmin](https://www.pgadmin.org/). To get connection information, use the command: `heroku run yarn connection -a your-review-app-name`.
