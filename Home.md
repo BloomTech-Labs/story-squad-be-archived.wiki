@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://drive.google.com/uc?id=1H4MWY-AWb7cCBv2brcqJb_y-DAWvvsoV" alt="story squad temp logo" width=450px height=300px />
+<img src="https://github.com/Lambda-School-Labs/story-squad-fe/blob/master/documenation/assets/placeholder_logo.png" alt="story squad temp logo" width=450px height=300px />
 </p>
 
 <h2 align="center">Welcome to the Story Squad Back End wiki!</h2> 
