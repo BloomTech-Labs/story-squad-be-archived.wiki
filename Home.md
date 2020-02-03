@@ -34,5 +34,11 @@ This content creation is where Story Squad pulls away from the rest of the pack.
 
 Story Squad uses handwriting recognition to translate the child's entries into an easy to read text snippet. Entries are moderated to ensure appropriate content, and then Story Squad's matching algorithm pairs each student up with a teammate based on grade and ability level. 
 
-Once kids are matched up, the competition begins! 
+Once kids are matched up, the competition begins! In the first round, each pair of students must allocate points between themselves and their teammate. While students may naturally score their own work higher, the Story Squad system naturally rewards objective self-evaluation; students quickly learn to compare the work fairly in order to maximize their overall score. 
+
+Once the first round of voting finishes, each team is pitted against another. Submissions are paired against the competition based on overall point allocation in the first round; the higher-rated of a team's two entries will pair against the higher-rated entry of their rivals, while the lower-rated entries square off. 
+
+During this phase of the competition, students are shown random pairs of entries from other matchups and given the opportunity to vote on their favorite.  As judges, kids sharpen their critical thinking and communication skills by providing guided, constructive feedback on each entry they see. 
+
+When the voting finishes, points are tallied and winners declared. the winner of each matchup is decided by total number of points, leaderboards are updated, and a new week begins. New cohorts of students begin every week, meaning there's no wrong time to join. As students continue to participate, the matching system tracks their progress and adjusts to keep matchups fair and exciting so that competitors want to come back again and again. 
 
