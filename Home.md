@@ -7,10 +7,10 @@
 
 Here you'll find detailed documentation of Story Squad's many moving parts. For a more concise overview, please take a look at the project docs.
 
-* [What is Story Squad?](what-is-story-squad)
-* [What Problem does Story Squad Address?](what-problem-does-story-squad-address)
-* [How Does Story Squad Work?](how-does-story-squad-work)
-* [What are Story Squad's Fundamental Design Principles?](what-are-story-squads-fundamental-design-principles)
+* [What is Story Squad?](#what-is-story-squad)
+* [What Problem does Story Squad Address?](#what-problem-does-story-squad-address)
+* [How Does Story Squad Work?](#how-does-story-squad-work)
+* [What are Story Squad's Fundamental Design Principles?](#what-are-story-squads-fundamental-design-principles)
 
 
 * [Setup Guide](https://github.com/Lambda-School-Labs/story-squad-be/wiki/Setup-Guide)
