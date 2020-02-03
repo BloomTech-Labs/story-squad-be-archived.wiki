@@ -44,3 +44,10 @@ When the voting finishes, points are tallied and winners declared. the winner of
 
 ### What are Story Squad's Fundamental Design Principles?
 
+To accomplish our goal of engaging kids in the learning process, these principles are at the heart of every design decision:
+
+* **Kids want to play games**. Every part of the site accessible by children should be 'gamified' such that kids don't know they're learning. The primary focus of the program is to get kids excited about reading and writing; more homework isn't what they need or want to do in their free time.
+* **Kids know when they're being treated 'like kids'**. The design of Story Squad, while child-directed, must walk a fine line. 
+
+
+
