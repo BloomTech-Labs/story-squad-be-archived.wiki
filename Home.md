@@ -10,7 +10,7 @@ Here you'll find detailed documentation of Story Squad's many moving parts. For 
 * [What is Story Squad?](what-is-story-squad)
 * [What Problem does Story Squad Address?](what-problem-does-story-squad-address)
 * [How Does Story Squad Work?](how-does-story-squad-work)
-* What are Story Squad's Fundamental Design Principles?
+* [What are Story Squad's Fundamental Design Principles?](what-are-story-squads-fundamental-design-principles)
 
 
 * [Setup Guide](https://github.com/Lambda-School-Labs/story-squad-be/wiki/Setup-Guide)
@@ -41,4 +41,6 @@ Once the first round of voting finishes, each team is pitted against another. Su
 During this phase of the competition, students are shown random pairs of entries from other matchups and given the opportunity to vote on their favorite.  As judges, kids sharpen their critical thinking and communication skills by providing guided, constructive feedback on each entry they see. 
 
 When the voting finishes, points are tallied and winners declared. the winner of each matchup is decided by total number of points, leaderboards are updated, and a new week begins. New cohorts of students begin every week, meaning there's no wrong time to join. As students continue to participate, the matching system tracks their progress and adjusts to keep matchups fair and exciting so that competitors want to come back again and again. 
+
+### What are Story Squad's Fundamental Design Principles?
 
