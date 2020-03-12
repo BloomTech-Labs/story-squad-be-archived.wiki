@@ -1,6 +1,6 @@
 Back End Setup Guide
 
-1. Clone BE repository.
+1. Clone BE repository and run ```yarn install``` to install Node dependencies.
 
 2. Create Docker PostgreSQL container. 
       - Use ```docker pull postgres``` to download image.  
