@@ -20,4 +20,8 @@ Back End Setup Guide
       GOOGLE_APPLICATION_CREDENTIALS='YOUR_GOOGLE_CLOUD_VISION_SERVICE_ACCOUNT_API_INFORMATION'
       ```
 
-4. 
+4. Generate a migration file using the following command:  
+      - ```yarn typeorm-dev migration:generate ss```
+      - Run the migration file ```yarn typeorm-dev migration:run```
+
+5. Start backend ```pipenv run yarn dev```
