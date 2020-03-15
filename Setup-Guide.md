@@ -21,6 +21,7 @@ Back End Setup Guide
       ```
 
 4. Generate, and run, a migration file using the following command:  
+      - **Note: with typeorm entities, do not generate migrations.**  
       - ```yarn typeorm-dev migration:run```
 
 5. Install Python dependencies ```pipenv install```  
