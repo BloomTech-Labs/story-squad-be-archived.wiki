@@ -27,3 +27,12 @@ Back End Setup Guide
    This will convert the requirements.txt to Pipfile and Pipfile.lock, these should be in the .gitignore and should not be uploaded to Github.
 
 6. Start backend ```pipenv run yarn dev```
+
+### Useful Commands
+-   **yarn dev** to start the local server
+-   **yarn build** to build the production version
+-   **yarn start** to start built production version
+-   **yarn test** to start server using testing environment
+-   **yarn typorm** to use typeorm CLI commands on a staging or production environment
+-   **yarn typeorm-dev** to use typeorm CLI commands on the development environment
+-   **yarn connection** to output connection information for a staging or production database
