@@ -21,7 +21,7 @@ Back End Setup Guide
       ```
 
 4. Generate, and run, a migration file using the following command:  
-      - Run the migration file ```yarn typeorm-dev migration:run```
+      - ```yarn typeorm-dev migration:run```
 
 5. Install Python dependencies ```pipenv install```  
    This will convert the requirements.txt to Pipfile and Pipfile.lock, these should be in the .gitignore and should not be uploaded to Github.
