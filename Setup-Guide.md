@@ -31,8 +31,10 @@ Back End Setup Guide
 
 ### Useful Commands
 -   **yarn dev** to start the local server
+-   **pipenv run yarn dev** to start the local server in the Python virtual environment with environment variables
 -   **yarn build** to build the production version
 -   **yarn start** to start built production version
+-   **pipenv run yarn start** to start built production version with Python VE and EV. Only use this locally. 
 -   **pipenv run yarn test** to start server using testing environment with Python environment variables
 -   **yarn typorm** to use typeorm CLI commands on a staging or production environment
 -   **yarn typeorm-dev** to use typeorm CLI commands on the development environment
