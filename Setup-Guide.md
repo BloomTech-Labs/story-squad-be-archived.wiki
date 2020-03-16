@@ -33,7 +33,7 @@ Back End Setup Guide
 -   **yarn dev** to start the local server
 -   **yarn build** to build the production version
 -   **yarn start** to start built production version
--   **yarn test** to start server using testing environment
+-   **pipenv run yarn test** to start server using testing environment with Python environment variables
 -   **yarn typorm** to use typeorm CLI commands on a staging or production environment
 -   **yarn typeorm-dev** to use typeorm CLI commands on the development environment
 -   **yarn connection** to output connection information for a staging or production database
