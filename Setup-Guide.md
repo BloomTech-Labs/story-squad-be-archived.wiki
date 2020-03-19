@@ -29,6 +29,40 @@ Back End Setup Guide
 
 6. Start backend ```pipenv run yarn dev```
 
+### Pipenv Issues
+### Getting Started with Python
+
+> Please follow this written tutorial to Install Python (latest version) pip and pipenv included - 
+>
+> [Installing Python 2]: https://github.com/LambdaSchool/CS-Wiki/wiki/Installing-Python-3-and-pipenv
+>
+> After Installing Python open Powershell / your preferred terminal other than GitBash and ensure you receive a version response for the following commands:
+>
+> 1. ```
+>    $ python3 --version OR python --version
+>    ```
+>
+> 2. ```
+>    $ pipenv --version
+>    ```
+>
+>    If you receive an error message for pipenv such as the one below you will need to follow the next set of numbered sets.
+>
+> ```json
+> pipenv : The term 'pipenv' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+> spelling of the name, or if a path was included, verify that the path is correct and try again.
+> At line:1 char:1
+> 
+> + pipenv install
+> ```
+>
+> 1. Run Powershell as ADMIN
+> 2. run `$ pip uninstall pipenv ` then run `$ pip install pipenv`
+> 3. Inside of a non-ADMIN Powershell run `$ pipenv --version` to ensure it installed properly.
+>
+> You may now continue to run `$ pipenv install` in the repositories root directory.
+
+
 ### Useful Commands
 -   **yarn dev** to start the local server
 -   **pipenv run yarn dev** to start the local server in the Python virtual environment with environment variables
