@@ -32,9 +32,9 @@ Back End Setup Guide
 ### Pipenv Issues
 ### Getting Started with Python
 
-> Please follow this written tutorial to Install Python (latest version) pip and pipenv included - 
+> Please follow this written tutorial to Install Python (latest version) pip and pipenv included - > https://github.com/LambdaSchool/CS-Wiki/wiki/Installing-Python-3-and-pipenv
 >
-> [Installing Python 2]: https://github.com/LambdaSchool/CS-Wiki/wiki/Installing-Python-3-and-pipenv
+> 
 >
 > After Installing Python open Powershell / your preferred terminal other than GitBash and ensure you receive a version response for the following commands:
 >
