@@ -3,7 +3,7 @@ Back End Setup Guide
 1. Clone BE repository and run ```yarn install --production=false``` to install all required dependencies (dev environment specified for @types)
 
 2. Create Docker PostgreSQL container. 
-      - Use ```docker pull postgres``` to download image.  
+      - Use ```docker pull postgres:12.1-alpine``` to download image.  
         PostgreSQL Docker image - https://hub.docker.com/_/postgres
       - Run image using the following command:  
         ```docker run --name ss-postgres --publish 5432:5432 postgres:12.1-alpine```   
