@@ -15,7 +15,7 @@ Back End Setup Guide
       PORT=4000
       SALT=10
       SECRET_SIGNATURE=Its a secret (example - create your own)
-      STRIPE_API=sk_test_v666XmnGJcP1Oz3GBg2iFmvd004Q3qp4jZ
+      STRIPE_API=STRIPE_KEY
       DATABASE_URL=postgresql://postgres:1234@localhost:5432/postgres
       GOOGLE_APPLICATION_CREDENTIALS='YOUR_GOOGLE_CLOUD_VISION_SERVICE_ACCOUNT_API_INFORMATION'
       ```
