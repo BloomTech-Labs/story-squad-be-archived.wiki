@@ -14,5 +14,5 @@ This section details the structure of Story Squad's Models.
 ### [Routes](https://github.com/Lambda-School-Labs/story-squad-be/wiki/routes)
 Here you'll find a breakdown of each backend route's purpose.
 
-### [Utilities](https://github.com/Lambda-School-Labs/story-squad-be/wiki/util)
+### [Utilities](https://github.com/Lambda-School-Labs/story-squad-be/wiki/utilities)
 An explanation of utility functions.
