@@ -1,4 +1,6 @@
-A step by step guide to TypeORM migrations. 
+A step by step guide to TypeORM migrations.
+
+> [SEEDING is being done through migration files, **DO NOT** use typeorm-dev on production to migrate]
 
 At the time of writing, our database has synchronize enabled, so all migrations for changes to schema and entities/tables are being automated. However, this leads to data loss as the automated migrations often take the simplest approach of dropping and creating a new table. This page will instruct you on how to use migrations for this project once data persistence becomes important.
 
