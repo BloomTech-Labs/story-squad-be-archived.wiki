@@ -17,7 +17,7 @@ Endpoints for Child users to get, post, and delete own Illustration data.
 Endpoints for Admin creation of Child team matches based on DS analysis metrics of Stories and Illustrations.
 ## parent
 Endpoints for Parent user to get own user data.
-##story
+## story
 Endpoints for Child users to get, post, and delete own Story data.
 ## stripe
 Endpoints for Parent payment information through Stripe platform integration.
