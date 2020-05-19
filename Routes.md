@@ -23,3 +23,5 @@ Endpoints for Child users to get, post, and delete own Story data.
 Endpoints for Parent payment information through Stripe platform integration.
 ## versus 
 Endpoints for Child users CCS match-ups across 2 teams based on points from battles.
+## voting
+Endpoints to get and submit votes during the voting portion of the game.
